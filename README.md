@@ -4,7 +4,13 @@
   </a>
 </p>
 
-<h1 align="center">Numan Nadeem</h1>
+<h3 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/name.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg" />
+    <img src="assets/name.svg" width="280" alt="Numan Nadeem" />
+  </picture>
+</h3>
 
 <p align="center">
   <picture>
