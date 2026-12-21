@@ -7,6 +7,14 @@
 <h1 align="center">Numan Nadeem</h1>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/portrait.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg" />
+    <img src="assets/portrait.svg" width="320" alt="ASCII portrait of Numan Nadeem" />
+  </picture>
+</p>
+
+<p align="center">
   <strong>Full-Stack Engineer</strong><br />
   React · Next.js · Node.js · Java · AWS
 </p>
@@ -19,14 +27,6 @@
 </p>
 
 ### About
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/portrait.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg" />
-    <img src="assets/portrait.svg" width="320" alt="ASCII portrait of Numan Nadeem" />
-  </picture>
-</p>
 
 <p align="center">
   I'm a <strong>Full-Stack Engineer</strong> with hands-on experience across the JavaScript and Java ecosystems. I build responsive interfaces, design RESTful APIs, and ship scalable applications to AWS with automated CI/CD pipelines. I care about clean architecture, measurable performance, and code that stays maintainable.
