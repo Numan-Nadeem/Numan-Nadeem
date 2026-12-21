@@ -86,7 +86,7 @@
 
 <p align="center">
   <strong>Also</strong><br />
-  GSAP · Framer Motion · TanStack Query · DaisyUI · n8n · Botpress · Railway · Render · Heroku
+  <img src="assets/also-stack.svg" alt="GSAP, Framer Motion, TanStack Query, DaisyUI, n8n, Botpress, Railway, Render, Heroku" />
 </p>
 
 ### Certifications
